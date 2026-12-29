@@ -29,7 +29,7 @@ Install an agent integration:
 | CLI | Manual inspection, shell scripts, or saving the raw response or one DTO | Private JSON export plus a small stdout manifest |
 | MCP | An agent that needs summary, plan, stages, split distributions, or a task timeline | Requested DTO sections, warnings, and the raw JSON export path |
 
-Both entry points read one History Server query resource. The tool does not provide Scheduler state, live polling, or individual split records.
+Each call reads one query snapshot from the History Server; call again to refresh. Split output contains per-stage aggregated distribution statistics, not individual split records.
 
 ## Documentation
 

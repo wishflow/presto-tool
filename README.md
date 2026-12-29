@@ -29,7 +29,7 @@
 | CLI | 人工排查、脚本调用、保存原始响应或某个 DTO | 私有 JSON 导出文件和 stdout 小清单 |
 | MCP | agent 只需概要、计划、阶段、split 分布或 task 时间线 | 请求的 DTO sections、warnings、原始 JSON 导出路径 |
 
-两种入口都只读取 History Server 的单条 query 资源。工具不提供 Scheduler 状态、实时轮询或单条 split 明细。
+每次调用读取一份 History Server query 快照；再次调用可刷新。split 输出是逐阶段的汇总分布统计，不包含单条 split 记录。
 
 ## 文档
 
